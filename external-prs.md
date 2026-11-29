@@ -36,13 +36,13 @@ Auto-generated daily — see the summary on the [profile README](README.md#-open
 | Jul 04, 2026 | [raineorshine/npm-check-updates](https://github.com/raineorshine/npm-check-updates) ⭐ 10k | [Fix major/minor/patch grouping when a range operator changes](https://github.com/raineorshine/npm-check-updates/pull/1907) |
 | Jul 03, 2026 | [krisk/Fuse](https://github.com/krisk/Fuse) ⭐ 20k | [fix(fieldNorm): count tabs and newlines as word separators](https://github.com/krisk/Fuse/pull/836) |
 | Jul 03, 2026 | [immerjs/immer](https://github.com/immerjs/immer) ⭐ 29k | [fix: undefined assigned to a prototype-inherited key gets dropped](https://github.com/immerjs/immer/pull/1262) |
-| Jul 03, 2026 | [denoland/deno](https://github.com/denoland/deno) ⭐ 108k | [fix(permissions): split comma-separated paths in --ignore-read](https://github.com/denoland/deno/pull/35661) |
+| Jul 03, 2026 | [denoland/deno](https://github.com/denoland/deno) ⭐ 109k | [fix(permissions): split comma-separated paths in --ignore-read](https://github.com/denoland/deno/pull/35661) |
 | Jul 03, 2026 | [bytesize-rs/bytesize](https://github.com/bytesize-rs/bytesize) ⭐ 168 | [fix: ideal_unit_std picks the wrong unit near power-of-unit boundaries](https://github.com/bytesize-rs/bytesize/pull/175) |
 | Jul 03, 2026 | [puppeteer/puppeteer](https://github.com/puppeteer/puppeteer) ⭐ 95k | [fix: don't throw in checkVisibility for a detached text node](https://github.com/puppeteer/puppeteer/pull/15197) |
 | Jul 03, 2026 | [pest-parser/pest](https://github.com/pest-parser/pest) ⭐ 5k | [Reject unescaped quote inside char literal in meta grammar](https://github.com/pest-parser/pest/pull/1175) |
 | Jul 02, 2026 | [withastro/astro](https://github.com/withastro/astro) ⭐ 64k | [Fix route generator throwing on a dynamic param value of 0](https://github.com/withastro/astro/pull/17247) |
 | Jul 02, 2026 | [Leaflet/Leaflet](https://github.com/Leaflet/Leaflet) ⭐ 46k | [Fix LatLng.validate throwing on null instead of returning false](https://github.com/Leaflet/Leaflet/pull/10276) |
-| Jul 01, 2026 | [solidjs/solid](https://github.com/solidjs/solid) ⭐ 36k | [fix(server): Show/Switch should ignore zero-arg function children](https://github.com/solidjs/solid/pull/2808) |
+| Jul 01, 2026 | [solidjs/solid](https://github.com/solidjs/solid) ⭐ 37k | [fix(server): Show/Switch should ignore zero-arg function children](https://github.com/solidjs/solid/pull/2808) |
 | Jul 01, 2026 | [toji/gl-matrix](https://github.com/toji/gl-matrix) ⭐ 5k | [Fix equals() returning true for vectors/values containing Infinity](https://github.com/toji/gl-matrix/pull/498) |
 | Jul 01, 2026 | [microsoft/playwright](https://github.com/microsoft/playwright) ⭐ 101k | [fix(routing): match ws(s) baseURL rewrite case-insensitively](https://github.com/microsoft/playwright/pull/41557) |
 | Jul 01, 2026 | [toss/es-toolkit](https://github.com/toss/es-toolkit) ⭐ 11k | [fix(compat/inRange): don't throw on a lone negative bound](https://github.com/toss/es-toolkit/pull/1835) |
