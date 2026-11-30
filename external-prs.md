@@ -5,6 +5,7 @@ Auto-generated daily — see the summary on the [profile README](README.md#-open
 
 | Merged | Repository | Pull request |
 |---|---|---|
+| Nov 29, 2026 | [weppos/publicsuffix-ruby](https://github.com/weppos/publicsuffix-ruby) ⭐ 669 | [Fix Wildcard#match? matching a wildcard rule against its own value](https://github.com/weppos/publicsuffix-ruby/pull/549) |
 | Nov 21, 2026 | [ratatui/ratatui](https://github.com/ratatui/ratatui) ⭐ 23k | [fix: Clear doesn't shrink a wide glyph straddling the left edge](https://github.com/ratatui/ratatui/pull/2628) |
 | Oct 24, 2026 | [gka/chroma.js](https://github.com/gka/chroma.js) ⭐ 10k | [fix(hcg): return chroma/grayness on [0..1] so rgb2hcg round-trips (#250)](https://github.com/gka/chroma.js/pull/393) |
 | Oct 24, 2026 | [gka/chroma.js](https://github.com/gka/chroma.js) ⭐ 10k | [fix: don't double-weight first color's hue in average](https://github.com/gka/chroma.js/pull/391) |
@@ -12,7 +13,7 @@ Auto-generated daily — see the summary on the [profile README](README.md#-open
 | Oct 19, 2026 | [dexie/Dexie.js](https://github.com/dexie/Dexie.js) ⭐ 14k | [fix(WhereClause): empty anyOf()/between() no longer empties an or()-union (#1607)](https://github.com/dexie/Dexie.js/pull/2319) |
 | Oct 01, 2026 | [arktypeio/arktype](https://github.com/arktypeio/arktype) ⭐ 7k | [fix(util): render bigints correctly in printable error messages](https://github.com/arktypeio/arktype/pull/1626) |
 | Aug 31, 2026 | [orf/gping](https://github.com/orf/gping) ⭐ 12k | [Fix off-by-one that leaves one stale point in the graph buffer](https://github.com/orf/gping/pull/580) |
-| Aug 20, 2026 | [sveltejs/svelte](https://github.com/sveltejs/svelte) ⭐ 89k | [fix: warn on undeclared shorthand event handlers on svelte:window/document/body](https://github.com/sveltejs/svelte/pull/18480) |
+| Aug 20, 2026 | [sveltejs/svelte](https://github.com/sveltejs/svelte) ⭐ 90k | [fix: warn on undeclared shorthand event handlers on svelte:window/document/body](https://github.com/sveltejs/svelte/pull/18480) |
 | Aug 19, 2026 | [mobxjs/mobx](https://github.com/mobxjs/mobx) ⭐ 28k | [fix: ObservableSet.replace only emits events for actual changes](https://github.com/mobxjs/mobx/pull/4672) |
 | Aug 18, 2026 | [TanStack/query](https://github.com/TanStack/query) ⭐ 50k | [fix(query-core): reset isPlaceholderData when select throws on placeholder data](https://github.com/TanStack/query/pull/11011) |
 | Aug 10, 2026 | [changesets/changesets](https://github.com/changesets/changesets) ⭐ 12k | [Do not bump ignored independent packages when exiting pre mode](https://github.com/changesets/changesets/pull/2092) |
@@ -84,4 +85,4 @@ Auto-generated daily — see the summary on the [profile README](README.md#-open
 | Apr 27, 2014 | [ragingwind/generator-chrome-extension](https://github.com/ragingwind/generator-chrome-extension) ⭐ 2k | [jshint warning](https://github.com/ragingwind/generator-chrome-extension/pull/53) |
 | Apr 23, 2014 | [mrzmyr/angular-google-plus](https://github.com/mrzmyr/angular-google-plus) ⭐ 51 | [change main value in bower.json](https://github.com/mrzmyr/angular-google-plus/pull/5) |
 
-**78 merged pull requests** · [see all on GitHub](https://github.com/search?q=is%3Apr+author%3Achatman-media+-user%3Achatman-media+is%3Amerged&type=pullrequests)
+**79 merged pull requests** · [see all on GitHub](https://github.com/search?q=is%3Apr+author%3Achatman-media+-user%3Achatman-media+is%3Amerged&type=pullrequests)
