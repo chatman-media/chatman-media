@@ -5,7 +5,7 @@ Auto-generated daily — see the summary on the [profile README](README.md#-open
 
 | Merged | Repository | Pull request |
 |---|---|---|
-| Nov 29, 2026 | [weppos/publicsuffix-ruby](https://github.com/weppos/publicsuffix-ruby) ⭐ 669 | [Fix Wildcard#match? matching a wildcard rule against its own value](https://github.com/weppos/publicsuffix-ruby/pull/549) |
+| Nov 29, 2026 | [weppos/publicsuffix-ruby](https://github.com/weppos/publicsuffix-ruby) ⭐ 668 | [Fix Wildcard#match? matching a wildcard rule against its own value](https://github.com/weppos/publicsuffix-ruby/pull/549) |
 | Nov 21, 2026 | [ratatui/ratatui](https://github.com/ratatui/ratatui) ⭐ 23k | [fix: Clear doesn't shrink a wide glyph straddling the left edge](https://github.com/ratatui/ratatui/pull/2628) |
 | Oct 24, 2026 | [gka/chroma.js](https://github.com/gka/chroma.js) ⭐ 10k | [fix(hcg): return chroma/grayness on [0..1] so rgb2hcg round-trips (#250)](https://github.com/gka/chroma.js/pull/393) |
 | Oct 24, 2026 | [gka/chroma.js](https://github.com/gka/chroma.js) ⭐ 10k | [fix: don't double-weight first color's hue in average](https://github.com/gka/chroma.js/pull/391) |
@@ -38,7 +38,7 @@ Auto-generated daily — see the summary on the [profile README](README.md#-open
 | Jul 03, 2026 | [krisk/Fuse](https://github.com/krisk/Fuse) ⭐ 20k | [fix(fieldNorm): count tabs and newlines as word separators](https://github.com/krisk/Fuse/pull/836) |
 | Jul 03, 2026 | [immerjs/immer](https://github.com/immerjs/immer) ⭐ 29k | [fix: undefined assigned to a prototype-inherited key gets dropped](https://github.com/immerjs/immer/pull/1262) |
 | Jul 03, 2026 | [denoland/deno](https://github.com/denoland/deno) ⭐ 109k | [fix(permissions): split comma-separated paths in --ignore-read](https://github.com/denoland/deno/pull/35661) |
-| Jul 03, 2026 | [bytesize-rs/bytesize](https://github.com/bytesize-rs/bytesize) ⭐ 168 | [fix: ideal_unit_std picks the wrong unit near power-of-unit boundaries](https://github.com/bytesize-rs/bytesize/pull/175) |
+| Jul 03, 2026 | [bytesize-rs/bytesize](https://github.com/bytesize-rs/bytesize) ⭐ 169 | [fix: ideal_unit_std picks the wrong unit near power-of-unit boundaries](https://github.com/bytesize-rs/bytesize/pull/175) |
 | Jul 03, 2026 | [puppeteer/puppeteer](https://github.com/puppeteer/puppeteer) ⭐ 95k | [fix: don't throw in checkVisibility for a detached text node](https://github.com/puppeteer/puppeteer/pull/15197) |
 | Jul 03, 2026 | [pest-parser/pest](https://github.com/pest-parser/pest) ⭐ 5k | [Reject unescaped quote inside char literal in meta grammar](https://github.com/pest-parser/pest/pull/1175) |
 | Jul 02, 2026 | [withastro/astro](https://github.com/withastro/astro) ⭐ 64k | [Fix route generator throwing on a dynamic param value of 0](https://github.com/withastro/astro/pull/17247) |
@@ -81,7 +81,7 @@ Auto-generated daily — see the summary on the [profile README](README.md#-open
 | Aug 03, 2017 | [jeremyevans/rodauth](https://github.com/jeremyevans/rodauth) ⭐ 1k | [Fix tabs in Readme](https://github.com/jeremyevans/rodauth/pull/39) |
 | Dec 31, 2014 | [sugar-framework/sugar](https://github.com/sugar-framework/sugar) ⭐ 430 | [Fix link to weber website](https://github.com/sugar-framework/sugar/pull/59) |
 | Jun 15, 2014 | [wardencommunity/warden](https://github.com/wardencommunity/warden) ⭐ 2k | [fix typos](https://github.com/wardencommunity/warden/pull/92) |
-| May 10, 2014 | [luislavena/bench-micro](https://github.com/luislavena/bench-micro) ⭐ 242 | [fix path to framework](https://github.com/luislavena/bench-micro/pull/9) |
+| May 10, 2014 | [luislavena/bench-micro](https://github.com/luislavena/bench-micro) ⭐ 241 | [fix path to framework](https://github.com/luislavena/bench-micro/pull/9) |
 | Apr 27, 2014 | [ragingwind/generator-chrome-extension](https://github.com/ragingwind/generator-chrome-extension) ⭐ 2k | [jshint warning](https://github.com/ragingwind/generator-chrome-extension/pull/53) |
 | Apr 23, 2014 | [mrzmyr/angular-google-plus](https://github.com/mrzmyr/angular-google-plus) ⭐ 51 | [change main value in bower.json](https://github.com/mrzmyr/angular-google-plus/pull/5) |
 
