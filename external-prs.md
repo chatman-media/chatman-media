@@ -24,7 +24,7 @@ Auto-generated daily — see the summary on the [profile README](README.md#-open
 | Aug 04, 2026 | [pillarjs/path-to-regexp](https://github.com/pillarjs/path-to-regexp) ⭐ 8k | [Fix stringify of param names with control characters](https://github.com/pillarjs/path-to-regexp/pull/445) |
 | Aug 02, 2026 | [dagrejs/graphlib](https://github.com/dagrejs/graphlib) ⭐ 1k | [Fix findCycles missing self-loops created with named edges](https://github.com/dagrejs/graphlib/pull/235) |
 | Jul 23, 2026 | [getzola/zola](https://github.com/getzola/zola) ⭐ 17k | [Expose page aliases to templates](https://github.com/getzola/zola/pull/3177) |
-| Jul 20, 2026 | [tokio-rs/tokio](https://github.com/tokio-rs/tokio) ⭐ 33k | [time: fix alt timer leaking cancelled entries into the wheel](https://github.com/tokio-rs/tokio/pull/8252) |
+| Jul 20, 2026 | [tokio-rs/tokio](https://github.com/tokio-rs/tokio) ⭐ 34k | [time: fix alt timer leaking cancelled entries into the wheel](https://github.com/tokio-rs/tokio/pull/8252) |
 | Jul 19, 2026 | [edmundhung/conform](https://github.com/edmundhung/conform) ⭐ 2k | [fix(zod): support z.readonly() in coerceFormValue and getZodConstraint](https://github.com/edmundhung/conform/pull/1239) |
 | Jul 17, 2026 | [sveltejs/devalue](https://github.com/sveltejs/devalue) ⭐ 2k | [fix: preserve shared-reference identity for Map keys in uneval](https://github.com/sveltejs/devalue/pull/164) |
 | Jul 16, 2026 | [konvajs/konva](https://github.com/konvajs/konva) ⭐ 15k | [fix: Arc.getSelfRect() reports a full circle for angle: 0, clockwise: true](https://github.com/konvajs/konva/pull/2054) |
@@ -45,7 +45,7 @@ Auto-generated daily — see the summary on the [profile README](README.md#-open
 | Jul 02, 2026 | [Leaflet/Leaflet](https://github.com/Leaflet/Leaflet) ⭐ 46k | [Fix LatLng.validate throwing on null instead of returning false](https://github.com/Leaflet/Leaflet/pull/10276) |
 | Jul 01, 2026 | [solidjs/solid](https://github.com/solidjs/solid) ⭐ 37k | [fix(server): Show/Switch should ignore zero-arg function children](https://github.com/solidjs/solid/pull/2808) |
 | Jul 01, 2026 | [toji/gl-matrix](https://github.com/toji/gl-matrix) ⭐ 5k | [Fix equals() returning true for vectors/values containing Infinity](https://github.com/toji/gl-matrix/pull/498) |
-| Jul 01, 2026 | [microsoft/playwright](https://github.com/microsoft/playwright) ⭐ 101k | [fix(routing): match ws(s) baseURL rewrite case-insensitively](https://github.com/microsoft/playwright/pull/41557) |
+| Jul 01, 2026 | [microsoft/playwright](https://github.com/microsoft/playwright) ⭐ 102k | [fix(routing): match ws(s) baseURL rewrite case-insensitively](https://github.com/microsoft/playwright/pull/41557) |
 | Jul 01, 2026 | [toss/es-toolkit](https://github.com/toss/es-toolkit) ⭐ 11k | [fix(compat/inRange): don't throw on a lone negative bound](https://github.com/toss/es-toolkit/pull/1835) |
 | Jun 30, 2026 | [postcss/postcss](https://github.com/postcss/postcss) ⭐ 28k | [Fix `Input#origin()` mixing null and undefined for unmapped end position](https://github.com/postcss/postcss/pull/2106) |
 | Jun 30, 2026 | [hustcc/timeago.js](https://github.com/hustcc/timeago.js) ⭐ 5k | [fix(toDate): handle negative timezone offsets](https://github.com/hustcc/timeago.js/pull/284) |
