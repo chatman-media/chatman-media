@@ -10,7 +10,7 @@ Auto-generated daily — see the summary on the [profile README](README.md#-open
 | Nov 21, 2026 | [ratatui/ratatui](https://github.com/ratatui/ratatui) ⭐ 23k | [fix: Clear doesn't shrink a wide glyph straddling the left edge](https://github.com/ratatui/ratatui/pull/2628) |
 | Oct 24, 2026 | [gka/chroma.js](https://github.com/gka/chroma.js) ⭐ 10k | [fix(hcg): return chroma/grayness on [0..1] so rgb2hcg round-trips (#250)](https://github.com/gka/chroma.js/pull/393) |
 | Oct 24, 2026 | [gka/chroma.js](https://github.com/gka/chroma.js) ⭐ 10k | [fix: don't double-weight first color's hue in average](https://github.com/gka/chroma.js/pull/391) |
-| Oct 21, 2026 | [Effect-TS/effect](https://github.com/Effect-TS/effect) ⭐ 17k | [fix: Duration.decode and Duration.times throwing on fractional values](https://github.com/Effect-TS/effect/pull/6270) |
+| Oct 21, 2026 | [Effect-TS/effect](https://github.com/Effect-TS/effect) ⭐ 18k | [fix: Duration.decode and Duration.times throwing on fractional values](https://github.com/Effect-TS/effect/pull/6270) |
 | Oct 19, 2026 | [dexie/Dexie.js](https://github.com/dexie/Dexie.js) ⭐ 14k | [fix(WhereClause): empty anyOf()/between() no longer empties an or()-union (#1607)](https://github.com/dexie/Dexie.js/pull/2319) |
 | Oct 01, 2026 | [arktypeio/arktype](https://github.com/arktypeio/arktype) ⭐ 7k | [fix(util): render bigints correctly in printable error messages](https://github.com/arktypeio/arktype/pull/1626) |
 | Aug 31, 2026 | [orf/gping](https://github.com/orf/gping) ⭐ 12k | [Fix off-by-one that leaves one stale point in the graph buffer](https://github.com/orf/gping/pull/580) |
@@ -46,7 +46,7 @@ Auto-generated daily — see the summary on the [profile README](README.md#-open
 | Jul 02, 2026 | [Leaflet/Leaflet](https://github.com/Leaflet/Leaflet) ⭐ 46k | [Fix LatLng.validate throwing on null instead of returning false](https://github.com/Leaflet/Leaflet/pull/10276) |
 | Jul 01, 2026 | [solidjs/solid](https://github.com/solidjs/solid) ⭐ 37k | [fix(server): Show/Switch should ignore zero-arg function children](https://github.com/solidjs/solid/pull/2808) |
 | Jul 01, 2026 | [toji/gl-matrix](https://github.com/toji/gl-matrix) ⭐ 5k | [Fix equals() returning true for vectors/values containing Infinity](https://github.com/toji/gl-matrix/pull/498) |
-| Jul 01, 2026 | [microsoft/playwright](https://github.com/microsoft/playwright) ⭐ 102k | [fix(routing): match ws(s) baseURL rewrite case-insensitively](https://github.com/microsoft/playwright/pull/41557) |
+| Jul 01, 2026 | [microsoft/playwright](https://github.com/microsoft/playwright) ⭐ 103k | [fix(routing): match ws(s) baseURL rewrite case-insensitively](https://github.com/microsoft/playwright/pull/41557) |
 | Jul 01, 2026 | [toss/es-toolkit](https://github.com/toss/es-toolkit) ⭐ 11k | [fix(compat/inRange): don't throw on a lone negative bound](https://github.com/toss/es-toolkit/pull/1835) |
 | Jun 30, 2026 | [postcss/postcss](https://github.com/postcss/postcss) ⭐ 28k | [Fix `Input#origin()` mixing null and undefined for unmapped end position](https://github.com/postcss/postcss/pull/2106) |
 | Jun 30, 2026 | [hustcc/timeago.js](https://github.com/hustcc/timeago.js) ⭐ 5k | [fix(toDate): handle negative timezone offsets](https://github.com/hustcc/timeago.js/pull/284) |
@@ -60,7 +60,7 @@ Auto-generated daily — see the summary on the [profile README](README.md#-open
 | Jun 23, 2026 | [Automattic/mongoose](https://github.com/Automattic/mongoose) ⭐ 27k | [fix(types): correct `Model.validate()` return type to `Promise<TRawDocType>`](https://github.com/Automattic/mongoose/pull/16340) |
 | Jun 23, 2026 | [sindresorhus/type-fest](https://github.com/sindresorhus/type-fest) ⭐ 17k | [`LastArrayElement`: Fix handling of tuples with optional elements](https://github.com/sindresorhus/type-fest/pull/1461) |
 | Jun 23, 2026 | [h3js/h3](https://github.com/h3js/h3) ⭐ 5k | [fix(sanitizeStatusCode): return default for non-numeric input instead of NaN](https://github.com/h3js/h3/pull/1420) |
-| Jun 23, 2026 | [Effect-TS/effect](https://github.com/Effect-TS/effect) ⭐ 17k | [fix(Cron): do not skip earlier days when the upcoming day is missing from the month](https://github.com/Effect-TS/effect/pull/6285) |
+| Jun 23, 2026 | [Effect-TS/effect](https://github.com/Effect-TS/effect) ⭐ 18k | [fix(Cron): do not skip earlier days when the upcoming day is missing from the month](https://github.com/Effect-TS/effect/pull/6285) |
 | Jun 22, 2026 | [immutable-js/immutable-js](https://github.com/immutable-js/immutable-js) ⭐ 33k | [fix(Repeat): lastIndexOf returned size instead of size - 1](https://github.com/immutable-js/immutable-js/pull/2227) |
 | Jun 21, 2026 | [sindresorhus/got](https://github.com/sindresorhus/got) ⭐ 14k | [Fix `searchParams` setter dropping the value when a URL is set](https://github.com/sindresorhus/got/pull/2454) |
 | Jun 20, 2026 | [streamich/memfs](https://github.com/streamich/memfs) ⭐ 2k | [fix: clamp negative truncate length to zero (uninitialized-memory leak)](https://github.com/streamich/memfs/pull/1261) |
