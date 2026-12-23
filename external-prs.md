@@ -48,7 +48,7 @@ Auto-generated daily — see the summary on the [profile README](README.md#-open
 | Jul 01, 2026 | [toji/gl-matrix](https://github.com/toji/gl-matrix) ⭐ 5k | [Fix equals() returning true for vectors/values containing Infinity](https://github.com/toji/gl-matrix/pull/498) |
 | Jul 01, 2026 | [microsoft/playwright](https://github.com/microsoft/playwright) ⭐ 103k | [fix(routing): match ws(s) baseURL rewrite case-insensitively](https://github.com/microsoft/playwright/pull/41557) |
 | Jul 01, 2026 | [toss/es-toolkit](https://github.com/toss/es-toolkit) ⭐ 11k | [fix(compat/inRange): don't throw on a lone negative bound](https://github.com/toss/es-toolkit/pull/1835) |
-| Jun 30, 2026 | [postcss/postcss](https://github.com/postcss/postcss) ⭐ 28k | [Fix `Input#origin()` mixing null and undefined for unmapped end position](https://github.com/postcss/postcss/pull/2106) |
+| Jun 30, 2026 | [postcss/postcss](https://github.com/postcss/postcss) ⭐ 29k | [Fix `Input#origin()` mixing null and undefined for unmapped end position](https://github.com/postcss/postcss/pull/2106) |
 | Jun 30, 2026 | [hustcc/timeago.js](https://github.com/hustcc/timeago.js) ⭐ 5k | [fix(toDate): handle negative timezone offsets](https://github.com/hustcc/timeago.js/pull/284) |
 | Jun 28, 2026 | [open-circle/valibot](https://github.com/open-circle/valibot) ⭐ 9k | [fix: cache word-count segmenter for non-primitive locales](https://github.com/open-circle/valibot/pull/1521) |
 | Jun 28, 2026 | [ramda/ramda](https://github.com/ramda/ramda) ⭐ 24k | [Fix R.clone returning the same reference for Error objects](https://github.com/ramda/ramda/pull/3533) |
@@ -84,6 +84,5 @@ Auto-generated daily — see the summary on the [profile README](README.md#-open
 | Jun 15, 2014 | [wardencommunity/warden](https://github.com/wardencommunity/warden) ⭐ 2k | [fix typos](https://github.com/wardencommunity/warden/pull/92) |
 | May 10, 2014 | [luislavena/bench-micro](https://github.com/luislavena/bench-micro) ⭐ 240 | [fix path to framework](https://github.com/luislavena/bench-micro/pull/9) |
 | Apr 27, 2014 | [ragingwind/generator-chrome-extension](https://github.com/ragingwind/generator-chrome-extension) ⭐ 2k | [jshint warning](https://github.com/ragingwind/generator-chrome-extension/pull/53) |
-| Apr 23, 2014 | [mrzmyr/angular-google-plus](https://github.com/mrzmyr/angular-google-plus) ⭐ 51 | [change main value in bower.json](https://github.com/mrzmyr/angular-google-plus/pull/5) |
 
-**80 merged pull requests** · [see all on GitHub](https://github.com/search?q=is%3Apr+author%3Achatman-media+-user%3Achatman-media+is%3Amerged&type=pullrequests)
+**79 merged pull requests** · [see all on GitHub](https://github.com/search?q=is%3Apr+author%3Achatman-media+-user%3Achatman-media+is%3Amerged&type=pullrequests)
