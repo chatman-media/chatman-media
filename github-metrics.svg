@@ -23,7 +23,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M5.5 3.5a2 2 0 100 4 2 2 0 000-4zM2 5.5a3.5 3.5 0 115.898 2.549 5.507 5.507 0 013.034 4.084.75.75 0 11-1.482.235 4.001 4.001 0 00-7.9 0 .75.75 0 01-1.482-.236A5.507 5.507 0 013.102 8.05 3.49 3.49 0 012 5.5zM11 4a.75.75 0 100 1.5 1.5 1.5 0 01.666 2.844.75.75 0 00-.416.672v.352a.75.75 0 00.574.73c1.2.289 2.162 1.2 2.522 2.372a.75.75 0 101.434-.44 5.01 5.01 0 00-2.56-3.012A3 3 0 0011 4z"/>
                             </svg>
-                            Followed by 3408 users
+                            Followed by 3407 users
                         </div>
                     </section>
                     <section>
@@ -36,8 +36,8 @@
                                     <rect class="day" x="45" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="60" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="75" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="90" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="105" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="90" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="105" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="120" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="135" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="150" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
@@ -82,7 +82,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
                             </svg>
-                            8572 Commits
+                            8571 Commits
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -94,20 +94,20 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M7.177 3.073L9.573.677A.25.25 0 0110 .854v4.792a.25.25 0 01-.427.177L7.177 3.427a.25.25 0 010-.354zM3.75 2.5a.75.75 0 100 1.5.75.75 0 000-1.5zm-2.25.75a2.25 2.25 0 113 2.122v5.256a2.251 2.251 0 11-1.5 0V5.372A2.25 2.25 0 011.5 3.25zM11 2.5h-1V4h1a1 1 0 011 1v5.628a2.251 2.251 0 101.5 0V5A2.5 2.5 0 0011 2.5zm1 10.25a.75.75 0 111.5 0 .75.75 0 01-1.5 0zM3.75 12a.75.75 0 100 1.5.75.75 0 000-1.5z"/>
                             </svg>
-                            1470 Pull requests opened
+                            1468 Pull requests opened
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path d="M8 9.5a1.5 1.5 0 100-3 1.5 1.5 0 000 3z"/>
                                 <path fill-rule="evenodd" d="M8 0a8 8 0 100 16A8 8 0 008 0zM1.5 8a6.5 6.5 0 1113 0 6.5 6.5 0 01-13 0z"/>
                             </svg>
-                            381 Issues opened
+                            380 Issues opened
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M2.75 2.5a.25.25 0 00-.25.25v7.5c0 .138.112.25.25.25h2a.75.75 0 01.75.75v2.19l2.72-2.72a.75.75 0 01.53-.22h4.5a.25.25 0 00.25-.25v-7.5a.25.25 0 00-.25-.25H2.75zM1 2.75C1 1.784 1.784 1 2.75 1h10.5c.966 0 1.75.784 1.75 1.75v7.5A1.75 1.75 0 0113.25 12H9.06l-2.573 2.573A1.457 1.457 0 014 13.543V12H2.75A1.75 1.75 0 011 10.25v-7.5z"/>
                             </svg>
-                            442 issue comments
+                            437 issue comments
                         </div>
                     </section>
                     <section>
@@ -128,7 +128,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M5.5 3.5a2 2 0 100 4 2 2 0 000-4zM2 5.5a3.5 3.5 0 115.898 2.549 5.507 5.507 0 013.034 4.084.75.75 0 11-1.482.235 4.001 4.001 0 00-7.9 0 .75.75 0 01-1.482-.236A5.507 5.507 0 013.102 8.05 3.49 3.49 0 012 5.5zM11 4a.75.75 0 100 1.5 1.5 1.5 0 01.666 2.844.75.75 0 00-.416.672v.352a.75.75 0 00.574.73c1.2.289 2.162 1.2 2.522 2.372a.75.75 0 101.434-.44 5.01 5.01 0 00-2.56-3.012A3 3 0 0011 4z"/>
                             </svg>
-                            Following 3640 users
+                            Following 3639 users
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -140,7 +140,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25zm0 2.445L6.615 5.5a.75.75 0 01-.564.41l-3.097.45 2.24 2.184a.75.75 0 01.216.664l-.528 3.084 2.769-1.456a.75.75 0 01.698 0l2.77 1.456-.53-3.084a.75.75 0 01.216-.664l2.24-2.183-3.096-.45a.75.75 0 01-.564-.41L8 2.694v.001z"/>
                             </svg>
-                            Starred 2317 repositories
+                            Starred 2316 repositories
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -408,14 +408,14 @@
                                 <rect x="0" y="0" width="220" height="8" fill="white" rx="5"/>
                             </mask>
                             <rect mask="url(#issues-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                            <rect mask="url(#issues-bar)" x="0" y="0" width="22.058047493403695" height="8" fill="#238636"/>
-                            <rect mask="url(#issues-bar)" x="22.058047493403695" y="0" width="0" height="8" fill="#56d364"/>
-                            <rect mask="url(#issues-bar)" x="22.058047493403695" y="0" width="0" height="8" fill="#8B949E"/>
-                            <rect mask="url(#issues-bar)" x="22.058047493403695" y="0" width="0" height="8" fill="#c9d1d9"/>
-                            <rect mask="url(#issues-bar)" x="22.058047493403695" y="0" width="197.94195250659632" height="8" fill="#8957e5"/>
-                            <rect mask="url(#issues-bar)" x="220.00000000000003" y="0" width="0" height="8" fill="#d2a8ff"/>
-                            <rect mask="url(#issues-bar)" x="220.00000000000003" y="0" width="0" height="8" fill="#8B949E"/>
-                            <rect mask="url(#issues-bar)" x="220.00000000000003" y="0" width="0" height="8" fill="#c9d1d9"/>
+                            <rect mask="url(#issues-bar)" x="0" y="0" width="22.116402116402114" height="8" fill="#238636"/>
+                            <rect mask="url(#issues-bar)" x="22.116402116402114" y="0" width="0" height="8" fill="#56d364"/>
+                            <rect mask="url(#issues-bar)" x="22.116402116402114" y="0" width="0" height="8" fill="#8B949E"/>
+                            <rect mask="url(#issues-bar)" x="22.116402116402114" y="0" width="0" height="8" fill="#c9d1d9"/>
+                            <rect mask="url(#issues-bar)" x="22.116402116402114" y="0" width="197.88359788359787" height="8" fill="#8957e5"/>
+                            <rect mask="url(#issues-bar)" x="220" y="0" width="0" height="8" fill="#d2a8ff"/>
+                            <rect mask="url(#issues-bar)" x="220" y="0" width="0" height="8" fill="#8B949E"/>
+                            <rect mask="url(#issues-bar)" x="220" y="0" width="0" height="8" fill="#c9d1d9"/>
                         </svg>
                         <div class="followup legend field fill-width">
                             <div class="field">
@@ -430,7 +430,7 @@
                                     <path fill="#8957e5" d="M11.28 6.78a.75.75 0 00-1.06-1.06L7.25 8.69 5.78 7.22a.75.75 0 00-1.06 1.06l2 2a.75.75 0 001.06 0l3.5-3.5z"/>
                                     <path fill="#8957e5" fill-rule="evenodd" d="M16 8A8 8 0 110 8a8 8 0 0116 0zm-1.5 0a6.5 6.5 0 11-13 0 6.5 6.5 0 0113 0z"/>
                                 </svg>
-                                <span class="no-wrap">341 <small>closed</small></span>
+                                <span class="no-wrap">340 <small>closed</small></span>
                             </div>
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -453,13 +453,13 @@
                                 <rect x="0" y="0" width="220" height="8" fill="white" rx="5"/>
                             </mask>
                             <rect mask="url(#pr-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                            <rect mask="url(#issues-bar)" x="0" y="0" width="8.9857045609258" height="8" fill="#238636"/>
-                            <rect mask="url(#issues-bar)" x="8.9857045609258" y="0" width="0" height="8" fill="#56d364"/>
-                            <rect mask="url(#issues-bar)" x="8.9857045609258" y="0" width="0.44928522804628995" height="8" fill="#8B949E"/>
-                            <rect mask="url(#issues-bar)" x="9.43498978897209" y="0" width="0" height="8" fill="#c9d1d9"/>
-                            <rect mask="url(#issues-bar)" x="9.43498978897209" y="0" width="18.42069434989789" height="8" fill="#da3633"/>
-                            <rect mask="url(#issues-bar)" x="27.85568413886998" y="0" width="0" height="8" fill="#ff7b72"/>
-                            <rect mask="url(#issues-bar)" x="27.85568413886998" y="0" width="192.14431586113002" height="8" fill="#8957e5"/>
+                            <rect mask="url(#issues-bar)" x="0" y="0" width="8.997955010224949" height="8" fill="#238636"/>
+                            <rect mask="url(#issues-bar)" x="8.997955010224949" y="0" width="0" height="8" fill="#56d364"/>
+                            <rect mask="url(#issues-bar)" x="8.997955010224949" y="0" width="0.4498977505112475" height="8" fill="#8B949E"/>
+                            <rect mask="url(#issues-bar)" x="9.447852760736197" y="0" width="0" height="8" fill="#c9d1d9"/>
+                            <rect mask="url(#issues-bar)" x="9.447852760736197" y="0" width="18.295841854124063" height="8" fill="#da3633"/>
+                            <rect mask="url(#issues-bar)" x="27.74369461486026" y="0" width="0" height="8" fill="#ff7b72"/>
+                            <rect mask="url(#issues-bar)" x="27.74369461486026" y="0" width="192.25630538513974" height="8" fill="#8957e5"/>
                             <rect mask="url(#issues-bar)" x="220" y="0" width="0" height="8" fill="#d2a8ff"/>
                         </svg>
                         <div class="followup legend field fill-width">
@@ -473,7 +473,7 @@
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                     <path fill="#8957e5" fill-rule="evenodd" d="M5 3.254V3.25v.005a.75.75 0 110-.005v.004zm.45 1.9a2.25 2.25 0 10-1.95.218v5.256a2.25 2.25 0 101.5 0V7.123A5.735 5.735 0 009.25 9h1.378a2.251 2.251 0 100-1.5H9.25a4.25 4.25 0 01-3.8-2.346zM12.75 9a.75.75 0 100-1.5.75.75 0 000 1.5zm-8.5 4.5a.75.75 0 100-1.5.75.75 0 000 1.5z"/>
                                 </svg>
-                                <span class="no-wrap">1283 <small>merged</small></span>
+                                <span class="no-wrap">1282 <small>merged</small></span>
                             </div>
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -486,7 +486,7 @@
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                     <path fill="#da3633" fill-rule="evenodd" d="M10.72 1.227a.75.75 0 011.06 0l.97.97.97-.97a.75.75 0 111.06 1.061l-.97.97.97.97a.75.75 0 01-1.06 1.06l-.97-.97-.97.97a.75.75 0 11-1.06-1.06l.97-.97-.97-.97a.75.75 0 010-1.06zM12.75 6.5a.75.75 0 00-.75.75v3.378a2.251 2.251 0 101.5 0V7.25a.75.75 0 00-.75-.75zm0 5.5a.75.75 0 100 1.5.75.75 0 000-1.5zM2.5 3.25a.75.75 0 111.5 0 .75.75 0 01-1.5 0zM3.25 1a2.25 2.25 0 00-.75 4.372v5.256a2.251 2.251 0 101.5 0V5.372A2.25 2.25 0 003.25 1zm0 11a.75.75 0 100 1.5.75.75 0 000-1.5z"/>
                                 </svg>
-                                <span class="no-wrap">123 <small>closed</small></span>
+                                <span class="no-wrap">122 <small>closed</small></span>
                             </div>
                         </div>
                     </section>
@@ -1052,7 +1052,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path d="M10.896 2H8.75V.75a.75.75 0 00-1.5 0V2H5.104a.25.25 0 00-.177.427l2.896 2.896a.25.25 0 00.354 0l2.896-2.896A.25.25 0 0010.896 2zM8.75 15.25a.75.75 0 01-1.5 0V14H5.104a.25.25 0 01-.177-.427l2.896-2.896a.25.25 0 01.354 0l2.896 2.896a.25.25 0 01-.177.427H8.75v1.25zm-6.5-6.5a.75.75 0 000-1.5h-.5a.75.75 0 000 1.5h.5zM6 8a.75.75 0 01-.75.75h-.5a.75.75 0 010-1.5h.5A.75.75 0 016 8zm2.25.75a.75.75 0 000-1.5h-.5a.75.75 0 000 1.5h.5zM12 8a.75.75 0 01-.75.75h-.5a.75.75 0 010-1.5h.5A.75.75 0 0112 8zm2.25.75a.75.75 0 000-1.5h-.5a.75.75 0 000 1.5h.5z"/>
                             </svg>
-                            Average per day at ~3.13
+                            Average per day at ~3.11
                         </div>
                     </section>
                 </div>
@@ -2045,6 +2045,11 @@
                                 <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
                                 <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
                             </g>
+                            <g transform="translate(-3.4, 8)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
                         </g>
                     </g>
                 </svg>
@@ -2520,6 +2525,7 @@
                                 <g transform="translate(765, 0)">
                                     <rect class="day" x="0" y="4" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="0" y="19" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="0" y="34" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                 </g>
                             </g>
                         </svg>
@@ -2543,7 +2549,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>pgvector/pgvector</span>
-                                        <span>starred 23 days ago</span>
+                                        <span>starred 24 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Open-source vector similarity search for Postgres</div>
@@ -2577,13 +2583,13 @@
                                             <path d="M8 9.5a1.5 1.5 0 100-3 1.5 1.5 0 000 3z"/>
                                             <path fill-rule="evenodd" d="M8 0a8 8 0 100 16A8 8 0 008 0zM1.5 8a6.5 6.5 0 1113 0 6.5 6.5 0 01-13 0z"/>
                                         </svg>
-                                        890
+                                        891
                                     </div>
                                     <div>
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                             <path fill-rule="evenodd" d="M7.177 3.073L9.573.677A.25.25 0 0110 .854v4.792a.25.25 0 01-.427.177L7.177 3.427a.25.25 0 010-.354zM3.75 2.5a.75.75 0 100 1.5.75.75 0 000-1.5zm-2.25.75a2.25 2.25 0 113 2.122v5.256a2.251 2.251 0 11-1.5 0V5.372A2.25 2.25 0 011.5 3.25zM11 2.5h-1V4h1a1 1 0 011 1v5.628a2.251 2.251 0 101.5 0V5A2.5 2.5 0 0011 2.5zm1 10.25a.75.75 0 111.5 0 .75.75 0 01-1.5 0zM3.75 12a.75.75 0 100 1.5.75.75 0 000-1.5z"/>
                                         </svg>
-                                        206
+                                        208
                                     </div>
                                 </div>
                             </section>
@@ -2623,7 +2629,7 @@
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                             <path fill-rule="evenodd" d="M5 3.25a.75.75 0 11-1.5 0 .75.75 0 011.5 0zm0 2.122a2.25 2.25 0 10-1.5 0v.878A2.25 2.25 0 005.75 8.5h1.5v2.128a2.251 2.251 0 101.5 0V8.5h1.5a2.25 2.25 0 002.25-2.25v-.878a2.25 2.25 0 10-1.5 0v.878a.75.75 0 01-.75.75h-4.5A.75.75 0 015 6.25v-.878zm3.75 7.378a.75.75 0 11-1.5 0 .75.75 0 011.5 0zm3-8.75a.75.75 0 100-1.5.75.75 0 000 1.5z"/>
                                         </svg>
-                                        847
+                                        850
                                     </div>
                                     <div>
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -2636,7 +2642,7 @@
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                             <path fill-rule="evenodd" d="M7.177 3.073L9.573.677A.25.25 0 0110 .854v4.792a.25.25 0 01-.427.177L7.177 3.427a.25.25 0 010-.354zM3.75 2.5a.75.75 0 100 1.5.75.75 0 000-1.5zm-2.25.75a2.25 2.25 0 113 2.122v5.256a2.251 2.251 0 11-1.5 0V5.372A2.25 2.25 0 011.5 3.25zM11 2.5h-1V4h1a1 1 0 011 1v5.628a2.251 2.251 0 101.5 0V5A2.5 2.5 0 0011 2.5zm1 10.25a.75.75 0 111.5 0 .75.75 0 01-1.5 0zM3.75 12a.75.75 0 100 1.5.75.75 0 000-1.5z"/>
                                         </svg>
-                                        607
+                                        609
                                     </div>
                                 </div>
                             </section>
@@ -2658,13 +2664,8 @@
                             <div class="entry">
                                 <span class="value">477</span>
                                 <div class="bar" style="height: 2.5px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
-                                9
-                                <div class="bottom">Dec.</div>
-                            </div>
-                            <div class="entry">
-                                <span class="value"></span>
-                                <div class="bar" style="height: 2.5px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                                 10
+                                <div class="bottom">Dec.</div>
                             </div>
                             <div class="entry">
                                 <span class="value"></span>
@@ -2725,6 +2726,11 @@
                                 <span class="value"></span>
                                 <div class="bar" style="height: 2.5px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                                 22
+                            </div>
+                            <div class="entry">
+                                <span class="value"></span>
+                                <div class="bar" style="height: 2.5px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                                23
                             </div>
                         </div>
                     </section>
@@ -2734,13 +2740,8 @@
                             <div class="entry">
                                 <span class="value"></span>
                                 <div class="bar" style="height: 0px; background-color: var(--color-calendar-graph-day-L0-bg)"></div>
-                                9
-                                <div class="bottom">Dec.</div>
-                            </div>
-                            <div class="entry">
-                                <span class="value"></span>
-                                <div class="bar" style="height: 0px; background-color: var(--color-calendar-graph-day-L0-bg)"></div>
                                 10
+                                <div class="bottom">Dec.</div>
                             </div>
                             <div class="entry">
                                 <span class="value"></span>
@@ -2801,6 +2802,11 @@
                                 <span class="value"></span>
                                 <div class="bar" style="height: 0px; background-color: var(--color-calendar-graph-day-L0-bg)"></div>
                                 22
+                            </div>
+                            <div class="entry">
+                                <span class="value"></span>
+                                <div class="bar" style="height: 0px; background-color: var(--color-calendar-graph-day-L0-bg)"></div>
+                                23
                             </div>
                         </div>
                     </section>
@@ -2811,11 +2817,12 @@
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                         <path fill-rule="evenodd" d="M5.5 3.5a2 2 0 100 4 2 2 0 000-4zM2 5.5a3.5 3.5 0 115.898 2.549 5.507 5.507 0 013.034 4.084.75.75 0 11-1.482.235 4.001 4.001 0 00-7.9 0 .75.75 0 01-1.482-.236A5.507 5.507 0 013.102 8.05 3.49 3.49 0 012 5.5zM11 4a.75.75 0 100 1.5 1.5 1.5 0 01.666 2.844.75.75 0 00-.416.672v.352a.75.75 0 00.574.73c1.2.289 2.162 1.2 2.522 2.372a.75.75 0 101.434-.44 5.01 5.01 0 00-2.56-3.012A3 3 0 0011 4z"/>
                     </svg>
-                    3408 followers
+                    3407 followers
                 </h2>
                 <div class="row">
                     <section class="people">
-                        <img class="avatar" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAACXBIWXMAAAsTAAALEwEAmpwYAAADWUlEQVR4nIWVXW8UZRTH5xP8Dld+A68NiJHa7sxsZ9vdnX2ZlwtvvJKES26M0eiNFxAiAt1uoVDKWyAWqhDFC2LUilEULAaVF+PLpkBb7Q4zX4LsTHeYzgsmJzvPnGef//M/5/zPGcXHjSxIWOo19sT+ooUf/irRKnalDmevyW6ldn1cJck0RTnXmTyce0EQgT4/rlxeqbuT1/sx09z7fdy7NI+hzYo+K/ox0U6iP8b63zwoRYx8nHn0BQwPJ/7PKtZhSrcxi0rn54Yf2yzaHRoB7jr2IpWQ74Dy8QFr7SCldexctfhR9bOgP2N+SuUXGh3UOfQHtFIxPsKaQSsMP8gDPSylQ5QuYfg4AW6P9scY06JOi9oVrSvaXnn1Iynl0gxi0GRSVrHekZGHWCtY8+hvya4LjP9JK5mom9SvUCnShpIFvYjxgOYs2inKXzBxmvIy5n+JDEZ2RNSbmG/KzngrpqykdOfjLlHdI6/0aAe4B2Ssj/PCthdPoKdS1BH1O2q2bP83BE3uKtmErmG/IS+fCwnuk9Ew2GdM59HnRH+C8wnGfZq5faFkvQdk7BFWj/Z7MtKjXdRj31NbopqrKiWl239oL2DcwpxGfX7j3qD+dQI03fv+8MAftDqo82H6fqS+RK2o3wPcz5i4QyN36ChDl3MU7Tzjq1hz6IsYFxjfL2NFM8HHnRL1Saji7NhUoscZyr/R8LA9HA/nd5pfMjmFupZRUmQrtDuoRS2uxPqI4Dycv2h9zsTbsut12eHK9ngsxXTWsfcxOs1AUtnJEsSgU6JuDGn+SmMZ8y7N69Q6ou6WnWcpR5Q3cC5TeVdGrlDxcLqi5lZSiR7LmIuDKbeJm1g4fexrTFblpSOiHkf/gdp+Rv+mtYbVHWYgn2mAewL9NqaH3cf+iXoS18N5SPt9RjqoM6g92hvYH/DaSqji7KdFSRR3MJXPUz6N/g3VJGJk92g+xorW16mdQg/HWPGU8ofeBYwwD2nErcQ315cwblDPEX+wJdPOQSn1E+fv00wAbcG9xmQf+0MZ8xPfGz+V0wD3K6rfbg18RrQM0030Q1LawL6FeXk4WNPVj1xdUZM0Peyjz0DTdpWJsJ7OVCiswvCzECHTdODR6z2aFxn3sM9RjoZvDPoUH422MexhQbcAAAAASUVORK5CYII=" width="28" height="28" alt="" />
+                        <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAABwUEAQb/xAAtEAABAwIFAwMCBwAAAAAAAAABAgMEBREABhIhMQciQRNhgUJRCBQWIzKh0v/EABgBAAIDAAAAAAAAAAAAAAAAAAUGAQME/8QAHxEAAQQCAgMAAAAAAAAAAAAAAQACAxEEBRJRFCEy/9oADAMBAAIRAxEAPwBQlus0ynuOhIDTQud7D3JP9k4lxcyJmVl+lRKdUjJZbDjzjsZQabSeDqAN7+LA3xrqpYnU5o960OkFJSrQQLG5uSALI1nf7Y9FmDM8KjZVnzQiRHMSG48xqUCF9hI3BI8bXPjBGfILDTUpavWRZTTJNd2iHq/nysZIg0aZT006WxUvWH7rLiFJLZA279xvzg1R+IOvhPfS6Wo/fQ5/vCNnBXSzqWMuU79Wy4s5tRbZQG1kqLqgSlepFgb8b2w5UDJGXaJRolNi0yKpqM2Gwp2Ola12+pSrbk84yeTL2jzdXigfAR22qS2h1p5qNIaW56iQCpooJ5tz5ufnE6vSpE2mz4k1mQI77YaLbjiCHUA8FYSDa19ivzizjh4wjN32S0APo0h0XJhthpHlE6e0ik5qj1CnxFNLaZ1pCgXG0u35Gq+9vf3wmJq89KQH5Mt1flTclxAPxqxCqI/IMOvxSUaD/D6D8ePi2NyVFSEqPJAxLtxkg+irjkSdr//Z" width="28" height="28" alt="" />
+                        <img class="avatar" src="data:image/png;base64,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" width="28" height="28" alt="" />
                         <img class="avatar" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd+UAAAACXBIWXMAAAsTAAALEwEAmpwYAAADe0lEQVR4nNWWW0/bSBSAbY+Zm8fjawkhpJHgpS2wy8Nqq7Ldi3ZLAoRcjNS+Fn5OS/tfWu2qxY2J292FsEug3f+wtA1/AKkvqSZxjJNSiWulHmlk2To+35w5lzmS9DUIQJwCbNAvAqN8WCMFv04LfgiprV0qDCCG7EpYk7xWW/IO2k41DFTM8aXAIDEwufPkDwGTlw86S0C1uafPIDUuFkqNFHMqYSAnYEmoWw03NCPFLgSmEouxhdrLfs/EkUbvXvddX6i9Errn9swohZ/AtFJjjy419gahVjl8dWZPVWJqRqkew6QIRopbe5BnHLFoMYJ6R1BeDF4CbJ4+e1Hml9uqt38oYiQtd48QFf7cVbURp6czpGccvLCZ8LTVBt7+Ic78fPtMXlrT96tg+d2HTozKO2+odTWG9QTyrEuX/v1P6Ahd+5v7lRMDANIRu/V4Dekjdu8bn1q9R+fDBrWzjgJU2RyZ0Jk74ZpjU2PQnZwAKlTERnChvmVMrdyNN6KPOvrso8fC5mc7iF0JA7FTVv6nScxsDJUVVRZP1Z6cULx3bdl7Hy+evpZO6gjpxHep8VqEwyjWatRI9cdUxQYlhfUwGQtW2moC6sZQIXx0MtMB9erQa7Whe2O8zxa9YutlkUxHWU3yfij6b6ykQEbQnWdBUkkrbu4A4lpJY9DMuYNAM3frelIHENfUljZ3upvvZjCcWw8A4qTPS6g5VCus+13vGk1ijsUwBQwp4qkPj+ty50hb0XrfHrry3UxSRwgxx2xW2t4VDrB53xe2peMEQIbozbUHMJE05vTqXVKoNzT7qq2oUFZT38+YuR9uQHdynKevp2UAAbVzDl0It83p1Xu9/4QNenPtoQLZ8UlznLgzK5W4LKo7b6idcwd1kJF1ebUZlcXbD+63K9UTA/oMZX6aBd7/h72GLQzSxb/2EE/H3iNDFP7fr+Nu5B20wfL+IRr9cfbUQJFIdN4PBvuoXtluUitrEStr84qIU6/1Rd1o7nkgw4EEOakQPqzpi0F98A7k5e3dI1gr6rMHbZz3N1RinW/0EI0Y5xM1GpVD8m7swOae1wE2L2bOEZ5a5Y3OaDF4AYs6Y/P+iyFywfMNgAzj3/pHDAHDvz75XZSTdBmiIh1Z5XrXUxHLxdqLU9XZWYTylEby6yHO+yFi7uWOiVIkYggG2PgysPPKR1wct9Ct1HVfAAAAAElFTkSuQmCC" width="28" height="28" alt="" />
                         <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAABwgFBgT/xAAwEAABAgQCCAMJAAAAAAAAAAABAgMABAURBiEHEhMUMUFxwTJhchUiUYGRk7HR4f/EABYBAQEBAAAAAAAAAAAAAAAAAAMEBf/EABsRAAIDAAMAAAAAAAAAAAAAAAABAgMRBBIx/9oADAMBAAIRAxEAPwCc0+IR3FBpr4k2JlbRDTnhVyj06IKBT65jNpmeRt5dlpb6m1ZhdjYX8sxFBYqorDtNDZZG7IAySLFHIW6XEZt3I6SSLa69RgYJG6YTrMzwJZQyD61jsgxwFTdY3xzWVn6/5CK4j2do+Q2clvzhv57NH7cgcq01qzzgigMwcA1t3D+J5eabd2aDdp3K90nj2PyirHqtT6pQyqVnWXA43a7bovYj6giI7UkJmjb4wn4V4I6CAtqUnokJYsEXGDmxw1RZZV7iXU8rqtw9kCCGap70xMOLbQpSb2vqwpaRFFL0sgH3UyTNvthX5UYEanU5xmcWht9aUjkISTYaSfp//9k=" width="28" height="28" alt="" />
                         <img class="avatar" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAjElEQVR4nGP4RAPAQENDz+9YsW9OC1Z0etNCZA3EqGSAUPvmtCwp9MWKdkyuRDaUGJUMo4Z+whtSxCMSwnTJyDN0+8SyHZMriUEkGPrm5XMic+SooUtwhend88cu7dsAR+/fvSUyTJF13TpzEMVQ6gKGUUM/DeG8v2TwGnp600IiiyU86PiamUMtnQIAa/etxNREL+gAAAAASUVORK5CYII=" width="28" height="28" alt="" />
@@ -2838,7 +2845,6 @@
                         <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAABAUHBgL/xAAsEAABAwIEBAYCAwAAAAAAAAABAgMEBREABhIhEyIxQQcUFUJRsRbBUmGh/8QAFwEAAwEAAAAAAAAAAAAAAAAAAAEDAv/EABkRAQEBAAMAAAAAAAAAAAAAAAEAEQIhMf/aAAwDAQACEQMRAD8An9H4cOjtNJli7bpWdb+g7dsYeq5llepyvIPi5UoB1RJ5b3sASRbGsrdCp02j+abZBddb5XUqPW1/n9YG8P8AK8CtZfks1RnQ6HbtOEEEAgHWPkEfWJGetR3cLnKlW9erDcGpLbbkEa2nGRa5A6dfi+D0UCEEBLgkuqQSgruN7KI/WJw6+mk5kcdpTi+FHkamCrqQDt/mKbCm0qoRxJXNQ0pxSiU6ztzHAmeQOyJ/MY/GItPW1MaU3wkvEscmkHmF798J861Gps1JunyHVNCOjfhEpCgd+3a1sG1WQtiJOCQlV2vcL9b45zq2l+PlCS4LvSYKEOn+QFrfZwyHpSdO+Hcd2gR3o8h5ytOtB3QSOHvvY7bfF74xNMqrlPYVHUuQgpWeQe3+sX2noCYwUL3Lbf0nEg8QqJFZzZN4ZcSHCHCARa569sLhy3pspl//2Q==" width="28" height="28" alt="" />
                         <img class="avatar" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAACXBIWXMAAAsTAAALEwEAmpwYAAAG8klEQVR4nF2We2xT1x3H/Vf3z5I4fiVOcOK8iHmlDe028U+llm7dXxPq0NTSImjZP6XAQkczsk4brBGlaF3Lqw10XVCi0tEsVUdoVjKgSUe3OCR+JHbsc9/3+h37Xt97fR/GDzSdc0MK++qnK1nW+Zzf6/zOMVUq1Uq1Wr33kKrIHtRXk9f6Xz906uTbuq5X790rlyulUqlYLOp6UdU0RVFkuSBKUj6fz+VyJkisfoeAuCrc5v92mnpvQJz668Tgwanr18vlSrEIWaqqGt8ChMqiKAqCsLKygqAP+li9V6lUy+VKuVyp3P/nLp8Ojpyixz+YGDxIhAJ375YgCEmBYLVQUCRJEvL5bDabTqcNT+FqwypVgwi1RuXjdGLi4sKFt2b+3J9jCb1YVFRFhkiDqcqFghF4Op2OJ+ImI6ertupjuVQqIWhFyOc/G/v77/v2Dx3eM3Lk5ctnT5XLFU3TCopSUCBS13VV0yRZ5lHgqVQqFudMaO1DuLtIpVJp1uvd/uNnN/f0btyw6ePf7Du6c/uzzzwDAGYk0Qhd13VFVSVJyuVymQx0k+FokxHpGq6IZHBfemnPlke3tnd2t7V3ud3tnvZWZ7NrS0+v1zsnywVJkmSYAFgioz6JZILhaJIhTCUkA6fpuqbrug65AGC9W3/Q0dm9zuVubetoaGyy2uwt7o5Wd8eJt99BZRF4nhfyeUGA9Uml01yMo1iSoAmT4RQkGi2CukTXi1c+G9vc09vU7HK1trla2ixWm7PZ1dTsstocx47/MY8KnUqlVlYy2Vw2s5JJJBIMC90kKNyk67CBNU1TVFVBUjXIBb7Z8wP7f7hlw7oWd1Ozq67O7GxaV1Nba3M0vH/6dC6XS6VSHMcmEolMOp1MJlmOIWmCoDCCwkwQgXCFgoIaT1FUWAGBWi5Mnjv0syftjgZ7Q2NtXZ253vLT7U/17/3F+OWRTCYDg6UJlmMSyUQsxtEMSVAYbkAhToFNJxtC4IKiZEBQmDj75JZOm91htTksVlttbd3R/fvwK+8Fv/06mUzQNIkREYohYzGO41gKQQkKIynchHAFSZIlJFlahS/65tnLJ868urPeYq23WL9fU/PII9+7ePzI7Id/AOEQF+NwEkRAmKAwlmMZlqFQ7DgJYE4NlghNRLaqkdHRk798jhg+5m60NzQ6rVZbm6vZO/zOhd8dSqaSNEMBPBIBIYLCGJZhWJqiCZwECIqZDFZe/M6Mn319hztaW6ZOHDh74PkGR8P69ra/DA4c3b2jq7Prjf7+SDQcAaEICJEUznKrUAJBSQo3rbJQuwlC3tD09ExPz2Nud9uPNndzfzv95u7n/Jfe9398ssXl6lrv2bip54VdL/oCd8KRRZwEDEPTDEXSOEFiBIlyCnEGkRd4XhAE+N314u6u9R6ns8lisXzx1pHI8Lu3//Tm0Z//xGKxuN1tHs+mDRs3H+r7VTDkC0cWMSJCUjiErhWKRyx+TYIwOfnPRx/b2tbeZTbXd3V1ffHBu5PH+64cOzz+6cjw8HBLS0uj02m3259++ilf8I4vOB8M+ZdBCCMiRkJJBEXK5VaRgjAw8Nve3idaoUeeQCAQDAa80zfGPx8bujD0+NbHnU6n3Wbv7Oy8MvbpvH9uzued83kXgvNL4UAUW4Y5pYk1TyEOplMUDxw46HA46urMO3bsQNvlGJbZtesFs9lsqbdYrdZX9r1ye/a2b2lhPnhnzuedXZj1LswuLM6HoiGcwmiGMolrQm0qFwpRADzdHpvNZqm3DA4OZtLJW9fGHTZrY0Pjtm3brl69ysbYKAmWoqHg8qI/HFhY8s0vzvvDgTC2jFE4hMoPniQ0yTVNm56Z6V7fbTaba2trf/16X9DvPX/+7EcfXRRFMZvNxuIcTuPLRCSMLYdAeCkaWoyGQiC8jEeiJMAozHQ/aOioLK9yVVX1BwIej8disdTU1Hw+9gnLkDgOoiDKxTguwZIsidM4zhCGYTQOKCxKgigJImTUBHNptOf9FEgyPKuiKEYBeO21/Xuf3+lf+A8Ay6IkAgx8c/vfNEdxSS6eiseSMTbB0jGGYMn73GiEiMA+NWR0qFGZbDa7gsSyNE2TN2/dOHPuzMSXX16fmvIHfRRDxlNxCE3F2ATHxFk6RtMcTXEUwZAEQ5qMAQJdg08BUcjneZ5fg/I8H4tzUzdv7Xl575nzH14aHb00OgrwaCqT4vMCXCLmBREen5zAZ3O5lexKOpMxodKgkbp6nUHB2xGhdV3nOGY+GDo3NDT97X+vTn71j2sTyVRSLhQ0ONyLGnpVGMPT8EzI502aBm8POPkfnqpGoWmKmJ65eWv663/dvBFcCkUBSKfTuWxWlCRFVTV0P6NnD7z64QhF3P8BN4kSYJV6wHUAAAAASUVORK5CYII=" width="28" height="28" alt="" />
                         <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAGQABAQADAQAAAAAAAAAAAAAABwYBAgUI/8QAJhAAAQMDAwMFAQAAAAAAAAAAAQIDBAAFEQYSIQcTMUFRYXGBkf/EABUBAQEAAAAAAAAAAAAAAAAAAAUE/8QAHBEAAgMAAwEAAAAAAAAAAAAAAQIAAxEEEiEx/9oADAMBAAIRAxEAPwDhsR0hLZ+PFZVIDDjbRb4X6mtkup2gIGSPSj2RftQzdRORW4LfdLhCW+2oc5981BxqRZpMRttKYJ6C0/bi1FbdBBadO9JH1VIlCUjBxRh0e1Xfbnb7hDvMANxIikHvFkt7cZBGSeT44x70lN3aFt4cFNVIqIAINexZtgc/LajjuOOIbQPJUcAVOvl567GWZjiG8oLW1WP3NSWm50m4agjKnPLkbklQDhyEn4HgVd3ZlDyYzjgyvIGaP4tXQxG6zsNnb1iyrTnTrUbgkuvwry6w3HCudq8lSyfxB/ooLYuUyOjYxMkNt5yEocIFNHXy4vx9NWG1MhCIild4gJ53JTtBz9KNC7T25AKm2yfcpqx/Pkj0n0z/2Q==" width="28" height="28" alt="" />
-                        <img class="avatar" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAACXBIWXMAAAsTAAALEwEAmpwYAAADNUlEQVR4nGNgIAIYmpj1TJ3BzsHBwMAwc868gMAgBspBfVvXwTMXJ86aa2RmXlhULC+vQAVDuyZPO3jm4sEzF+etWANxLxVAVHwSxNCDZy72TZ9FHXM5ObkmzZoHMfTA6Qu+QSFUMJSBgUFDW6e+o8fd21dRWYUKxjEzMsgIMAQ5qDWWxisKM/CwU2AWPwdDkQPD4VyGj+0Mv3vAqBtE/uxmuFLO0OvPoCFGoomJZgwvm2Bm4UDfuxi6/RjYmIkzsdyZ4RPcdYTQ+iQGFibcZrGwsgmISvkZC35sx2noz26GX+BAQEJMl7t1L01znl9gjG4iOye3moGdgrrB+UqeT+0MzxsZXjVjQY/qGD60oRo6ie/3YtPf67yP9bmyc3KjGKqgYSIsIW+vAoqNX7jRxzaGH12ohnYz/J4l/3uJ6cmJniq6VgwMjFATGRkZNU2cmJiZ+wOgShdEMlS54EPtQQKTExTmRzB86wQZ+rpfcnK6noqeNRsHzLFMzCwaRo5Zvmp36jkhhoboMRjLgJCRNAhB2MgicT5mboYSPloMj+tAhl4pY2BmYVU3cmBmYYMaKquqr6xreajX63cfG5qhfkvLA7e3IxsauL3db1l5YaKfsQwj3ND3bUzK2ubisqqIAGViYlbRtTra5w4PKbihwXu6ws7NQjY07NyslLNzE/0tjWUYoIbOkPk5U97ZFDX78giIiMmo7Gk0heQZZEM9exN95uQhG+ozJ69kY6+rgTjE0CtlDLeqGG5WMpzrs0YxVERSgYtHQFMcEaepFgzmcjhRSZKPuTyIkWqBSANHexxFpZUQhnLy8EspaoVbCsFd+rMbFK240PcuRgjjJzwjdDOc77MWEJXiFRRFmMsvLLGowul3LwtmLnrbwpBszhBnAkL5tkgGIaEvHQy6cqgpHwJ8TMXPlHNBFL1vZbhfA82R3zoZFkUxzAkHoTXxmNkUhHZnMOAEupLQXP+yieFiCXb9WIsrB/wFt7sGw+tmUF68X0OsiSkWDISBFD+ooDxdiNe4blDhvTSWwUCagQTAzMSgJc4Qog8q/2vdGCYHM8wKY2jwYKhxZUgwY7BWZGBnIcW4QQoA5zrrURvopyQAAAAASUVORK5CYII=" width="28" height="28" alt="" />
                     </section>
                 </div>
             </section>
@@ -2847,7 +2853,7 @@
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                         <path fill-rule="evenodd" d="M5.5 3.5a2 2 0 100 4 2 2 0 000-4zM2 5.5a3.5 3.5 0 115.898 2.549 5.507 5.507 0 013.034 4.084.75.75 0 11-1.482.235 4.001 4.001 0 00-7.9 0 .75.75 0 01-1.482-.236A5.507 5.507 0 013.102 8.05 3.49 3.49 0 012 5.5zM11 4a.75.75 0 100 1.5 1.5 1.5 0 01.666 2.844.75.75 0 00-.416.672v.352a.75.75 0 00.574.73c1.2.289 2.162 1.2 2.522 2.372a.75.75 0 101.434-.44 5.01 5.01 0 00-2.56-3.012A3 3 0 0011 4z"/>
                     </svg>
-                    3640 followed
+                    3639 followed
                 </h2>
                 <div class="row">
                     <section class="people">
@@ -2893,7 +2899,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 22 Dec 2026, 11:43:08 (timezone Asia/Bangkok) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 23 Dec 2026, 10:55:03 (timezone Asia/Bangkok) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
