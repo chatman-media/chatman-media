@@ -6,7 +6,7 @@ Auto-generated daily — see the summary on the [profile README](README.md#-open
 | Merged | Repository | Pull request |
 |---|---|---|
 | Dec 15, 2026 | [lsd-rs/lsd](https://github.com/lsd-rs/lsd) ⭐ 16k | [docs: document generated shell completions](https://github.com/lsd-rs/lsd/pull/1217) |
-| Nov 29, 2026 | [weppos/publicsuffix-ruby](https://github.com/weppos/publicsuffix-ruby) ⭐ 668 | [Fix Wildcard#match? matching a wildcard rule against its own value](https://github.com/weppos/publicsuffix-ruby/pull/549) |
+| Nov 29, 2026 | [weppos/publicsuffix-ruby](https://github.com/weppos/publicsuffix-ruby) ⭐ 669 | [Fix Wildcard#match? matching a wildcard rule against its own value](https://github.com/weppos/publicsuffix-ruby/pull/549) |
 | Nov 21, 2026 | [ratatui/ratatui](https://github.com/ratatui/ratatui) ⭐ 23k | [fix: Clear doesn't shrink a wide glyph straddling the left edge](https://github.com/ratatui/ratatui/pull/2628) |
 | Oct 24, 2026 | [gka/chroma.js](https://github.com/gka/chroma.js) ⭐ 10k | [fix(hcg): return chroma/grayness on [0..1] so rgb2hcg round-trips (#250)](https://github.com/gka/chroma.js/pull/393) |
 | Oct 24, 2026 | [gka/chroma.js](https://github.com/gka/chroma.js) ⭐ 10k | [fix: don't double-weight first color's hue in average](https://github.com/gka/chroma.js/pull/391) |
