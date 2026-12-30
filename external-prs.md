@@ -5,6 +5,7 @@ Auto-generated daily — see the summary on the [profile README](README.md#-open
 
 | Merged | Repository | Pull request |
 |---|---|---|
+| Dec 29, 2026 | [MikeMcl/bignumber.js](https://github.com/MikeMcl/bignumber.js) ⭐ 7k | [Fix toFormat grouping by secondaryGroupSize when groupSize is 0](https://github.com/MikeMcl/bignumber.js/pull/411) |
 | Dec 15, 2026 | [lsd-rs/lsd](https://github.com/lsd-rs/lsd) ⭐ 16k | [docs: document generated shell completions](https://github.com/lsd-rs/lsd/pull/1217) |
 | Nov 29, 2026 | [weppos/publicsuffix-ruby](https://github.com/weppos/publicsuffix-ruby) ⭐ 669 | [Fix Wildcard#match? matching a wildcard rule against its own value](https://github.com/weppos/publicsuffix-ruby/pull/549) |
 | Nov 21, 2026 | [ratatui/ratatui](https://github.com/ratatui/ratatui) ⭐ 23k | [fix: Clear doesn't shrink a wide glyph straddling the left edge](https://github.com/ratatui/ratatui/pull/2628) |
@@ -42,7 +43,7 @@ Auto-generated daily — see the summary on the [profile README](README.md#-open
 | Jul 03, 2026 | [bytesize-rs/bytesize](https://github.com/bytesize-rs/bytesize) ⭐ 170 | [fix: ideal_unit_std picks the wrong unit near power-of-unit boundaries](https://github.com/bytesize-rs/bytesize/pull/175) |
 | Jul 03, 2026 | [puppeteer/puppeteer](https://github.com/puppeteer/puppeteer) ⭐ 96k | [fix: don't throw in checkVisibility for a detached text node](https://github.com/puppeteer/puppeteer/pull/15197) |
 | Jul 03, 2026 | [pest-parser/pest](https://github.com/pest-parser/pest) ⭐ 5k | [Reject unescaped quote inside char literal in meta grammar](https://github.com/pest-parser/pest/pull/1175) |
-| Jul 02, 2026 | [withastro/astro](https://github.com/withastro/astro) ⭐ 64k | [Fix route generator throwing on a dynamic param value of 0](https://github.com/withastro/astro/pull/17247) |
+| Jul 02, 2026 | [withastro/astro](https://github.com/withastro/astro) ⭐ 65k | [Fix route generator throwing on a dynamic param value of 0](https://github.com/withastro/astro/pull/17247) |
 | Jul 02, 2026 | [Leaflet/Leaflet](https://github.com/Leaflet/Leaflet) ⭐ 46k | [Fix LatLng.validate throwing on null instead of returning false](https://github.com/Leaflet/Leaflet/pull/10276) |
 | Jul 01, 2026 | [solidjs/solid](https://github.com/solidjs/solid) ⭐ 37k | [fix(server): Show/Switch should ignore zero-arg function children](https://github.com/solidjs/solid/pull/2808) |
 | Jul 01, 2026 | [toji/gl-matrix](https://github.com/toji/gl-matrix) ⭐ 5k | [Fix equals() returning true for vectors/values containing Infinity](https://github.com/toji/gl-matrix/pull/498) |
@@ -85,4 +86,4 @@ Auto-generated daily — see the summary on the [profile README](README.md#-open
 | May 10, 2014 | [luislavena/bench-micro](https://github.com/luislavena/bench-micro) ⭐ 240 | [fix path to framework](https://github.com/luislavena/bench-micro/pull/9) |
 | Apr 27, 2014 | [ragingwind/generator-chrome-extension](https://github.com/ragingwind/generator-chrome-extension) ⭐ 2k | [jshint warning](https://github.com/ragingwind/generator-chrome-extension/pull/53) |
 
-**79 merged pull requests** · [see all on GitHub](https://github.com/search?q=is%3Apr+author%3Achatman-media+-user%3Achatman-media+is%3Amerged&type=pullrequests)
+**80 merged pull requests** · [see all on GitHub](https://github.com/search?q=is%3Apr+author%3Achatman-media+-user%3Achatman-media+is%3Amerged&type=pullrequests)
